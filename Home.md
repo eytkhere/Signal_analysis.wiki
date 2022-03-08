@@ -1,4 +1,4 @@
-Welcome to the Signal_analysis wiki!
+
 
 
 Simple Graph:
