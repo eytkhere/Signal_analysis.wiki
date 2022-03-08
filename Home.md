@@ -23,4 +23,7 @@ Frequency and Amplitude(dB):
 
 ![FvsA](https://user-images.githubusercontent.com/84699048/157228260-181c0308-30d4-4d82-a5d1-d097426f0d06.png)
 
+Small Resolution:
+
+![small_res](https://user-images.githubusercontent.com/84699048/157302938-9400709a-9d90-470a-88ff-76e9fbee2025.png)
 
